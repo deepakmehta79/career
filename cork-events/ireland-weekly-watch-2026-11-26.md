@@ -130,6 +130,7 @@ RoRo traffic through Irish ports rose 3% to 307,335 units and LoLo rose 5% to 34
 [Afloat.ie](https://afloat.ie/port-news/item/73808-imdo-q3-2026-unitised-traffic-report)
 
 **17–19 Nov — Ports and haulage**
+
 - Dublin Port is advancing the ABR2 (Alexandra Basin Redevelopment 2) planning application.
 - Irish Ferries plans a "Southern Corridor Ports Surcharge" on Rosslare freight.
 - Hauliers report a cash-flow crisis because there is still no date for fuel support payments.
