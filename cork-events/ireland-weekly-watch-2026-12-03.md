@@ -10,45 +10,54 @@
 ## Upcoming Events in Ireland
 
 ### 3XE Digital AI — "Ireland's Biggest AI Conference"
+
 - **Date:** 3 December 2026, 9:00–16:30, The Alex Hotel, Dublin
 - Applied AI for digital marketing and social media. A practitioner event rather than a policy one.
 - [Eventbrite](https://www.eventbrite.ie/e/3xe-digital-ai-irelands-biggest-ai-conference-2026-tickets-2000004589566)
 
 ### European Aviation Forum; Crisis Centres Directors-General meeting (Irish Presidency)
+
 - **Date:** 4 December 2026, Dublin
 - Aviation connectivity and EU crisis-response coordination, part of the Presidency's official calendar.
 - [Irish Presidency — Events calendar](https://irish-presidency.consilium.europa.eu/en/events/)
 
 ### International Conference on Machine Learning and ChatGPT
+
 - **Date:** 5 December 2026, Dublin *(conference-alert listing only: low profile, confirm before you go)*
 - [All Conference Alert — AI conferences in Ireland](https://www.allconferencealert.com/ireland/artificial-intelligence)
 
 ### COSAC Plenary (Parliamentary Dimension of the Presidency)
+
 - **Date:** 6–8 December 2026, Convention Centre Dublin
 - National parliaments' EU affairs committees and MEPs meet. The stalled MFF, Ukraine, enlargement and competitiveness are expected on the agenda.
 - [PARL EU 2026](https://parleu2026.ie/)
 
 ### Government Trade Forum
+
 - **Date:** 8 December 2026 *(single source)*
 - Convened by the Minister for Foreign Affairs and Trade with business groups. It comes after the US Section 301 findings, and whiskey, pharma and medtech exposure are expected to dominate.
 - [Vinetur](https://www.vinetur.com/en/20261201112318/ireland-says-it-is-closer-to-securing-a-us-tariff-exemption-for-irish-whiskey.html) · [gov.ie — earlier Trade Forum release](https://www.gov.ie/en/department-of-foreign-affairs/press-releases/t%C3%A1naiste-convenes-meeting-of-government-trade-forum/)
 
 ### Europol Management Board; ADVANCE Conference
+
 - **Date:** 8 December 2026, Dublin
 - Law-enforcement cooperation, including cyber and organised-crime threats to supply chains. It follows the EU–INTERPOL cooperation agreement adopted under the Irish Presidency.
 - [Transport for Ireland — Presidency events](https://www.transportforireland.ie/events/eu-presidency-events-in-ireland-2026/)
 
 ### Dáil: Final vote on the Defence (Amendment) Bill (Triple Lock)
+
 - **Date:** Expected Wednesday 9 December 2026, Leinster House
 - Report and final stages of the bill to remove the UN Security Council element of the Triple Lock. The Seanad must then pass it before the 17 December recess. See News below.
 - [RTÉ analysis](https://www.rte.ie/news/analysis-and-comment/2026/1121/1600089-triple-lock-analysis/) · [Our Triple Lock (campaign site)](https://ourtriplelock.ie/why)
 
 ### EU Public Employment Services (PES) Network meetings
+
 - **Date:** 10–11 December 2026, Dublin
 - Labour-market policy, including AI's effect on jobs. It follows the 1 December High-Level Conference on the Future of Work.
 - [Transport for Ireland — Presidency events](https://www.transportforireland.ie/events/eu-presidency-events-in-ireland-2026/)
 
 ### EU Building Information Modelling (BIM) Public Officials Group
+
 - **Date:** 10–11 December 2026, Dublin
 - Digitalisation of public construction procurement.
 - [Transport for Ireland — Presidency events](https://www.transportforireland.ie/events/eu-presidency-events-in-ireland-2026/)
@@ -58,30 +67,36 @@
 ## Upcoming Events Relevant to Ireland (Global)
 
 ### EPSCO Council (Employment & Social Policy; Health)
+
 - **Date:** 7–8 December 2026, Brussels (chaired by the Irish Presidency)
 - [Consilium — Forward look 30 Nov–13 Dec](https://www.consilium.europa.eu/en/press/press-releases/2026/11/27/forward-look-2026/)
 
 ### TTE Energy Council + Eurogroup
+
 - **Date:** 10 December 2026, Brussels
 - Energy ministers meet as Irish suppliers and regulators push for "plan-led" data centre growth. The Eurogroup is the last one under the Irish Presidency.
 - [Consilium — meeting calendar](https://www.consilium.europa.eu/en/meetings/calendar/)
 
 ### ECOFIN + Environment Council
+
 - **Date:** 11 December 2026, Brussels
 - Finance ministers meet as digital-levy and own-resources talks tied to the MFF continue, which matters for Ireland's corporation tax base. Environment ministers seek a position on revising the EU Emissions Trading System.
 - [Consilium — Environment Council 11 Dec](https://www.consilium.europa.eu/en/meetings/env/2026/12/11/)
 
 ### AGRIFISH, Foreign Affairs Council, General Affairs Council
+
 - **Date:** 14–15 December 2026, Brussels
 - The GAC prepares the December summit. The FAC covers Ukraine and the Middle East as UNIFIL's mandate runs out.
 - [Consilium — Forward look](https://www.consilium.europa.eu/en/press/press-releases/2026/11/27/forward-look-2026/)
 
 ### European Council — MFF 2028–2034, Ukraine, Enlargement
+
 - **Date:** 17–18 December 2026, Brussels
 - The last opportunity this year to agree the long-term budget, and the final major summit of Ireland's Presidency. Costa is expected to table a revised proposal beforehand. Ireland's red lines are CAP funding and opposition to an EU digital levy.
 - [Consilium — provisional agenda](https://data.consilium.europa.eu/doc/document/CM-5212-2026-INIT/en/pdf) · [Leaders' Agenda 2026](https://www.consilium.europa.eu/media/x41pvfn5/leaders-agenda_2026.pdf)
 
 ### Coming later
+
 - **30 December 2026:** The EU Deforestation Regulation starts applying to relevant shipments into the EU and Northern Ireland, covering cattle, cocoa, coffee, palm oil, soy, wood and rubber supply chains. [GFS — trade news](https://gfsdeliver.com/international-trade-news/november-2026)
 - **31 December 2026:** The UNIFIL mandate ends and the Irish Presidency of the Council concludes.
 - **25 January 2027:** USTR hearings on the proposed Section 301 tariffs. No new tariffs apply before then, and PwC expects the key measures in 2028.
@@ -123,6 +138,7 @@ Air cargo groups asked US Customs and Border Protection to delay new import-data
 [Logistics Manager](https://www.logisticsmanager.com/air-freight-industry-warns-of-disruption-from-new-us-import-rules/)
 
 **Ports — ongoing**
+
 - Hauliers warn that Dublin Port's new infrastructure levy could push up food and fuel costs.
 - The revised draft National Ports Policy treats ports as strategic national infrastructure, and CILT Ireland is calling for a national port-resilience approach.
 - Boluda's agreed acquisition of Samskip affects Irish short-sea container routes.
@@ -138,6 +154,7 @@ The AI Office has operated since August under the Regulation of Artificial Intel
 
 **1 Dec — Investigation: Irish data centres use less power than they projected**
 A TheJournal.ie investigation finds data centres are running below their contracted capacity, which raises questions about the need for further build-out.
+
 - Electricity suppliers asked the Department of Enterprise for "plan-led, not developer-led" AI and cloud growth in their submissions on the EU Cloud and AI Development Act.
 - An RTÉ investigation, cited by Euronews, puts data centre emissions at more than 1.7m tonnes of CO₂ last year.
 - AFP reports growing local opposition in Naas, Co. Kildare.
@@ -153,6 +170,7 @@ The Department of Enterprise, Tourism and Employment convened EU ministers and s
 [Irish Presidency — Events](https://irish-presidency.consilium.europa.eu/en/events/)
 
 **2–3 Dec — Research and funding**
+
 - €150m capital investment for higher education, with AI among the supported research areas.
 - Research Ireland's AI centre signed a data-sharing research partnership with two German Fraunhofer institutes *(single source)*.
 - Irish co-founded robotics start-up Sunrise raised a $40m Series A.
