@@ -110,6 +110,7 @@ Martin said AI will place heavy demands on energy supply, which ties into the da
 [Social News XYZ](https://www.socialnews.xyz/2026/12/15/irelands-martin-calls-ai-intelligence-beyond-human-comprehension/)
 
 **Context from last week**
+
 - 87% of public bodies (61 of 70) already use AI, across 132 projects ([Irish Times](https://www.irishtimes.com/ireland/2026/12/10/survey-suggests-87-of-public-bodies-in-ireland-are-using-ai/)).
 - The DPC secured pledges that AI agents' access to private messages won't be used for training ([Law Society Gazette](https://www.lawsociety.ie/gazette/top-stories/2026/december/tech-firms-give-dpc-ai-training-pledges/)).
 - The AI Office has had compulsory information powers since 1 December ([regulations.ai](https://regulations.ai/news/irelands-ai-office-gains-information-powers-on-1-december)).
